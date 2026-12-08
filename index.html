@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>পণ্যবাড়ি</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Cpath%20d%3D%22M9%2022.5%2024%209.5l15%2013V39H9Z%22%20fill%3D%22%230B2545%22%20stroke%3D%22%230B2545%22%20stroke-width%3D%226%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2228.5%22%20r%3D%224.6%22%20fill%3D%22%23F6C94B%22/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>/* থিম আগেই বসানো, যাতে পেজ খোলার সময় সাদা ঝলক না দেখায় */(function(){try{var t=localStorage.getItem('pb_theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='dark'?'#0b0f17':'#ffffff'}catch(e){}})()</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <span class="logo" onclick="go('home')"><svg class="blogo" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 22.5 24 9.5l15 13V39H9Z" fill="currentColor" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><circle cx="24" cy="28.5" r="4.6" fill="#F6C94B"/></svg> পণ্যবাড়ি</span>
+  <span id="hdr" class="row"></span>
+</header>
+<main id="app"><div class="empty">লোড হচ্ছে...</div></main>
+<footer class="ft"><div class="fg">
+<div><h3 class="ftlogo"><svg class="blogo" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 22.5 24 9.5l15 13V39H9Z" fill="currentColor" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><circle cx="24" cy="28.5" r="4.6" fill="#F6C94B"/></svg> পণ্যবাড়ি</h3><p>ঘরে বানানো সবকিছু, ক্যাম্পাসের কাছেই। ভার্সিটির শিক্ষার্থীদের জন্য।</p></div>
+<div><h4>ঘুরে দেখুন</h4><button onclick="go('home')">হোম</button><button onclick="go('req')">কাস্টম রিকোয়েস্ট</button><button onclick="go('orders')">আমার অর্ডার</button><button onclick="go('tiffin')">মিল সার্ভিস সাবস্ক্রিপশন</button><button onclick="tiffinM()">এই সপ্তাহের ক্যালেন্ডার</button></div>
+<div><h4>বিক্রেতাদের জন্য</h4><button onclick="go('seller')">দোকান খুলুন</button></div>
+<div><h4>কেনার আগে</h4><p>খাবারের উপকরণ ও অ্যালার্জেন, আর হাতের কাজের মাপ ও উপকরণ দেখে নিন।</p><button onclick="legalM('terms')">শর্তাবলি</button><button onclick="legalM('privacy')">প্রাইভেসি পলিসি</button></div>
+</div></footer><nav id="bnav" aria-label="মূল মেনু"></nav><div id="toast"></div>
+<div id="mdl"></div>
+
+<script src="js/core.js"></script>
+<script src="js/buyer.js"></script>
+<script src="js/requests.js"></script>
+<script src="js/profile.js"></script>
+<script src="js/seller.js"></script>
+<script src="js/meal.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
